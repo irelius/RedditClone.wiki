@@ -31,5 +31,7 @@
 ![image](https://user-images.githubusercontent.com/95676094/201011493-2387ccb6-5573-4245-8563-fb30722ba949.png)
 
 ## Likes
-### r/AskReddit
+### Liking a Post (r/AskReddit)
 ![image](https://user-images.githubusercontent.com/95676094/201011845-fee96217-0f63-48c5-a19f-069d92c8f6ae.png)
+### Disliking a Comment
+![image](https://user-images.githubusercontent.com/95676094/201013625-137a7054-4c1c-4c9c-824e-48252f2320e6.png)
