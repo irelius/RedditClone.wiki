@@ -26,15 +26,15 @@
     * Get a specific comment by id
 * **GET** - /comments/current
     * Get all comments made by current user
-* **GET** - /comments/user/:user_id
+* **GET** - /comments/users/:user_id
     * Get all comments made by a specific user by id
-* **GET** - /comments/post/:post_id
+* **GET** - /comments/posts/:post_id
     * Get all comments made on a specific post by id
-* **GET** - /comments/subreddit/:subreddit_id
+* **GET** - /comments/subreddits/:subreddit_id
     * Get all comments made on a specific subreddit
-* **POST** - /comments/post/:post_id
+* **POST** - /comments/posts/:post_id
     * Create a new comment on a specific post by id
-* **POST** - /comments/comment/:comment_id
+* **POST** - /comments/comments/:comment_id
     * Create a comment as a reply to another comment by id
 * **PUT** - /comments/:comment_id
     * Edit a specific comment by id
@@ -51,9 +51,9 @@
     * Get all posts made by current user
 * **GET** - /posts/users/:user_id
     * Get all posts made by a specific user by id
-* **GET** - /posts/subreddit/:subreddit_id
+* **GET** - /posts/subreddits/:subreddit_id
     * Get all posts made to a specific subreddit by id
-* **POST** - /posts/subreddit/:subreddit_id
+* **POST** - /posts/subreddits/:subreddit_id
     * Create a new post to a specific subreddit by id
 * **PUT** - /posts/:post_id
     * Edit a specific post by id
@@ -72,21 +72,19 @@
     * Update a subreddit's information (description, mods, members, posts, and comments) by id
 
 ## Likes
-* **GET** - /likes
-    * Get all likes and dislikes made to posts and comments
-* **GET** - /likes/users/current
+* **GET** - /users/current/likes
     * Get all likes and dislikes made by current user
-* **GET** - /likes/users/:user_id
+* **GET** - /users/:user_id/likes
     * Get all likes and dislikes made by a specific user by id
-* **GET** - /likes/post/:post_id
+* **GET** - /posts/:post_id/likes
     * Get all likes and dislikes made to a specific post by id
-* **GET** - /likes/comments/:comment_id
+* **GET** - /comments/:comment_id/likes
     * Get all likes and dislikes made to a specific comment by id
-* **POST** - /likes/posts/:post_id
+* **POST** - /posts/:post_id/likes
     * Create a like or dislike to a specific post by id
-* **POST** - /likes/comments/:comment_id
+* **POST** - /comments/:comment_id/likes
     * Create a like or dislike to a specific comment by id
-* **PUT** - /likes/posts/:post_id
+* **PUT** - /posts/:post_id/likes
     * Update the like status of a specific post by id to like, dislike, or neutral
-* **PUT** - /likes/comments/:comment_id
+* **PUT** - /comments/:comment_id/likes
     * Update the like status of a specific comment by id to like, dislike, or neutral
