@@ -5,3 +5,5 @@ Welcome to the RedditClone wiki!
 https://github.com/irelius/RedditClone/wiki/Database-Schema
 
 https://github.com/irelius/RedditClone/wiki/MVP-Features-List
+
+https://github.com/irelius/RedditClone/wiki/User-Stories
