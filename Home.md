@@ -1,6 +1,6 @@
 Welcome to the RedditClone wiki!
 
-![API Docs](https://github.com/irelius/RedditClone/wiki/API-Docs)
+[API Docs]!(https://github.com/irelius/RedditClone/wiki/API-Docs)
 
 https://github.com/irelius/RedditClone/wiki/Database-Schema
 
