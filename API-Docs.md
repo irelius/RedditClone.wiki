@@ -57,7 +57,7 @@
     * Create a new post to a specific subreddit by id
 * **PUT** - /posts/:post_id
     * Edit a specific post by id
-    * **DELETE** - /posts/:post_id
+* **DELETE** - /posts/:post_id
     * Delete a specific post by id
 
 
