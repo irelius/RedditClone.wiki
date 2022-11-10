@@ -29,6 +29,9 @@
 ## Comments
 ### r/programminghumor
 ![image](https://user-images.githubusercontent.com/95676094/201011493-2387ccb6-5573-4245-8563-fb30722ba949.png)
+### Creating a New Comment
+![image](https://user-images.githubusercontent.com/95676094/201013953-309104ef-e411-4470-9443-cda10d576b5b.png)
+
 
 ## Likes
 ### Liking a Post (r/AskReddit)
