@@ -115,33 +115,6 @@ state: {
             }
         }
     }
-    post_id: {
-        post_id: Integer
-        user_id: Integer
-        title: String
-        body: String
-        image: String
-        video: String
-        likes_total: Integer
-        comments: {
-            comment_id: {
-                id: Integer
-                user_id: Integer
-                subreddit_id: Integer
-                reply_to_id: Integer
-                body: String
-                likes_total: Integer
-            }
-            comment_id: {
-                id: Integer
-                user_id: Integer
-                subreddit_id: Integer
-                reply_to_id: Integer
-                body: String
-                likes_total: Integer
-            }
-        }
-    }
 }
 ```
 
