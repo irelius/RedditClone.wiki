@@ -7,7 +7,7 @@
     * Get all users
 * **GET** - /users/current
     * Get user by id
-* **GET** - /users/logout
+* **POST** - /users/logout
     * Log out of the current user
 * **POST** - /users/login
     * Log into the existing user
