@@ -35,34 +35,23 @@ state: {
             email: String
         }
     }
-    posts: {
-        post_id: {
-            id: Integer
-            user_id: Integer
-            title: String
-            body: String
-            image: String
-            video: String
-            likes_total: Integer
-        }
-        post_id: {
-            id: Integer
-            user_id: Integer
-            title: String
-            body: String
-            image: String
-            video: String
-            likes_total: Integer
-        }
-        post_id: {
-            id: Integer
-            user_id: Integer
-            title: String
-            body: String
-            image: String
-            video: String
-            likes_total: Integer
-        }
+	subreddits: {
+		subreddit_id: {
+			id: Integer,
+			name: String,
+			description: String,
+			created_at: Date,
+			updated_at: Date
+			
+		}
+		subreddit_id: {
+			id: Integer,
+			name: String,
+			description: String,
+			created_at: Date,
+			updated_at: Date
+			
+		}
     }
 }
 ```
@@ -186,10 +175,36 @@ state: {
     }
     subbreddit_id: {
         id: Integer
-        admin_id: Integer
-        mods_id: Array //Bonus Feature
         name: String
         description: String
+        admin: {
+            admin_id: {
+                id: Integer
+                first_name: String
+                last_name: String
+                user_name: String
+                profile_pic: String
+                email: String
+            }
+        }
+        mods: {
+            mod_id: {
+                id: Integer
+                first_name: String
+                last_name: String
+                user_name: String
+                profile_pic: String
+                email: String
+            }
+            mod_id: {
+                id: Integer
+                first_name: String
+                last_name: String
+                user_name: String
+                profile_pic: String
+                email: String
+            }
+        }
         users: {
             user_id: {
                 id: Integer
