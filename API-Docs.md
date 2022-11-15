@@ -72,19 +72,19 @@
     * Update a subreddit's information (description, mods, members, posts, and comments) by id
 
 ## Likes
-* **GET** - /users/current/likes
+* **GET** - /likes/users/current
     * Get all likes and dislikes made by current user
-* **GET** - /users/:user_id/likes
+* **GET** - /likes/users/:user_id
     * Get all likes and dislikes made by a specific user by id
-* **GET** - /posts/:post_id/likes
+* **GET** - /likes/posts/:post_id
     * Get all likes and dislikes made to a specific post by id
-* **GET** - /comments/:comment_id/likes
+* **GET** - /likes/comments/:comment_id
     * Get all likes and dislikes made to a specific comment by id
-* **POST** - /posts/:post_id/likes
+* **POST** - /likes/posts/:post_id
     * Create a like or dislike to a specific post by id
-* **POST** - /comments/:comment_id/likes
+* **POST** - /likes/comments/:comment_id
     * Create a like or dislike to a specific comment by id
-* **PUT** - /posts/:post_id/likes
+* **PUT** - /likes/posts/:post_id
     * Update the like status of a specific post by id to like, dislike, or neutral
-* **PUT** - /comments/:comment_id/likes
+* **PUT** - /likes/comments/:comment_id
     * Update the like status of a specific comment by id to like, dislike, or neutral
