@@ -65,9 +65,11 @@
 * **GET** - /subreddits
     * Get all subreddits created
 * **GET** - /subreddits/:subreddit_id
-    * Get a specific Subreddit by id
+    * Get a specific subreddit by id
+* **GET** - /subreddits/:subreddit_id/users
+    * Get all users of a subreddit by id
 * **POST** - /subreddits
-    * Create a new subreddits
+    * Create a new subreddit
 * **PUT** - /subreddits/:subreddit_id
     * Update a subreddit's information (description, mods, members, posts, and comments) by id
 
